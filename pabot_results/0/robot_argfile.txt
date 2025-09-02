@@ -1,0 +1,16 @@
+--suite Tests.Add To Cart Test
+--variable CALLER_ID:09205f7dd88a4607965f8af3a73ad721
+--variable PABOTLIBURI:127.0.0.1:8270
+--variable PABOTEXECUTIONPOOLID:5
+--variable PABOTISLASTEXECUTIONINPOOL:0
+--variable PABOTNUMBEROFPROCESSES:7
+--variable PABOTQUEUEINDEX:0
+--variable PABOTLASTLEVEL:Tests.Add To Cart Test
+--listener RobotStackTracer
+--log NONE
+--report NONE
+--xunit NONE
+--outputdir .\pabot_results\0
+--consolecolors off
+--consolemarkers off
+tests/

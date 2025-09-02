@@ -1,0 +1,627 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.4 on win32)" generated="2025-09-02T10:47:29.117235" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\nisarga.k\Desktop\RobotFramework - Task\tests">
+<suite id="s1-s1" name="Checkout Test" source="C:\Users\nisarga.k\Desktop\RobotFramework - Task\tests\checkout_test.robot">
+<test id="s1-s1-t1" name="Test Checkout" line="6">
+<kw name="Open Login Page" owner="reduce_page">
+<kw name="Load Environment" owner="base">
+<kw name="Load Env" owner="env_loader">
+<msg time="2025-09-02T10:47:30.030890" level="INFO">${BROWSER} = chrome</msg>
+<msg time="2025-09-02T10:47:30.032484" level="INFO">${FNAME} = Nishvin</msg>
+<msg time="2025-09-02T10:47:30.034021" level="INFO">${LNAME} = K</msg>
+<msg time="2025-09-02T10:47:30.035727" level="INFO">${COMP_NAME} = MITM</msg>
+<msg time="2025-09-02T10:47:30.038448" level="INFO">${R_PASSWORD} = nopenope.19</msg>
+<msg time="2025-09-02T10:47:30.042412" level="INFO">${RC_PASSWORD} = nopenope.19</msg>
+<msg time="2025-09-02T10:47:30.044176" level="INFO">${EMAIL} = nopeisnot19@gmail.com</msg>
+<msg time="2025-09-02T10:47:30.046423" level="INFO">${INVALID_EMAIL} = nopeisnot@gmail.com</msg>
+<msg time="2025-09-02T10:47:30.049099" level="INFO">${PASSWORD} = nopenope.19</msg>
+<msg time="2025-09-02T10:47:30.052912" level="INFO">${EMPTY_PASSWORD} = </msg>
+<msg time="2025-09-02T10:47:30.056884" level="INFO">${PRODUCT_NAME} = Laptop</msg>
+<msg time="2025-09-02T10:47:30.059628" level="INFO">${CITY_NAME} = Mysore</msg>
+<msg time="2025-09-02T10:47:30.065454" level="INFO">${ADDRESS1} = RP Road Kalamandir Nanjangud</msg>
+<msg time="2025-09-02T10:47:30.068043" level="INFO">${PIN} = 571301</msg>
+<msg time="2025-09-02T10:47:30.071520" level="INFO">${MOBILE} = 9876544214</msg>
+<msg time="2025-09-02T10:47:30.073519" level="INFO">${CARD_NUM} = 4485601711271511</msg>
+<msg time="2025-09-02T10:47:30.075617" level="INFO">${MONTH} = 12</msg>
+<msg time="2025-09-02T10:47:30.078667" level="INFO">${YEAR} = 2031</msg>
+<msg time="2025-09-02T10:47:30.080400" level="INFO">${CVV} = 682</msg>
+<msg time="2025-09-02T10:47:30.084896" level="INFO">${BASE_URL} = https://demo.nopcommerce.com/</msg>
+<msg time="2025-09-02T10:47:30.085207" level="INFO">Loaded BASE_URL: https://demo.nopcommerce.com/</msg>
+<status status="PASS" start="2025-09-02T10:47:30.023397" elapsed="0.061942"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:47:30.022212" elapsed="0.063457"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:30.086543" level="INFO">Opening browser 'chrome' to base url 'https://demo.nopcommerce.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-02T10:47:30.085951" elapsed="9.412164"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-02T10:47:39.498437" elapsed="0.255112"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:47:30.021465" elapsed="9.732337"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:47:39.755262" elapsed="0.391532"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:40.148161" level="INFO">Clicking element 'class:ico-login'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:47:40.147288" elapsed="3.044660"/>
+</kw>
+<arg>LOGIN_LINK</arg>
+<status status="PASS" start="2025-09-02T10:47:39.754357" elapsed="3.437849"/>
+</kw>
+<kw name="Give the Input" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:47:43.193818" elapsed="0.179772"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:43.374883" level="INFO">Typing text 'nopeisnot19@gmail.com' into text field '//input[@class='email']'.</msg>
+<arg>${${locator}}</arg>
+<arg>${${input_data}}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:47:43.373986" elapsed="1.167835"/>
+</kw>
+<arg>EMAIL_FIELD</arg>
+<arg>EMAIL</arg>
+<status status="PASS" start="2025-09-02T10:47:43.192629" elapsed="1.349721"/>
+</kw>
+<kw name="Give the Input" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:47:44.545442" elapsed="0.248995"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:44.796346" level="INFO">Typing text 'nopenope.19' into text field '//input[@class='password']'.</msg>
+<arg>${${locator}}</arg>
+<arg>${${input_data}}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:47:44.795020" elapsed="1.656113"/>
+</kw>
+<arg>PASSWORD_FIELD</arg>
+<arg>PASSWORD</arg>
+<status status="PASS" start="2025-09-02T10:47:44.543848" elapsed="1.907542"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:47:46.452540" elapsed="0.524276"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:46.977860" level="INFO">Clicking element '//button[@class='button-1 login-button']'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:47:46.977192" elapsed="2.440993"/>
+</kw>
+<arg>LOGIN_BUTTON</arg>
+<status status="PASS" start="2025-09-02T10:47:46.451749" elapsed="2.966684"/>
+</kw>
+<kw name="Give the Input" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:47:49.422002" elapsed="0.197732"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:49.620947" level="INFO">Typing text 'Laptop' into text field '//input[@id='small-searchterms']'.</msg>
+<arg>${${locator}}</arg>
+<arg>${${input_data}}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:47:49.620137" elapsed="1.491097"/>
+</kw>
+<arg>SEARCH_BOX</arg>
+<arg>PRODUCT_NAME</arg>
+<status status="PASS" start="2025-09-02T10:47:49.418788" elapsed="1.692812"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:47:51.112771" elapsed="0.130464"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:51.244282" level="INFO">Clicking element '//button[@class='button-1 search-box-button']'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:47:51.243633" elapsed="1.285885"/>
+</kw>
+<arg>SEARCH_BTN</arg>
+<status status="PASS" start="2025-09-02T10:47:51.112016" elapsed="1.417786"/>
+</kw>
+<kw name="Scroll to the Asus Product" owner="search_products">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${ASUS_PRODUCT}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-09-02T10:47:52.530927" elapsed="0.785940"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ASUS_PRODUCT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:47:53.317999" elapsed="0.714658"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:47:52.530189" elapsed="1.502874"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:47:54.034440" elapsed="0.362078"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:54.397658" level="INFO">Clicking element '//h2[@class='product-title']/a[text()='Asus Laptop']'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:47:54.396981" elapsed="2.429064"/>
+</kw>
+<arg>ASUS_PRODUCT</arg>
+<status status="PASS" start="2025-09-02T10:47:54.033644" elapsed="2.792660"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:47:56.827757" elapsed="0.262397"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:57.091260" level="INFO">Clicking element 'css:#add-to-cart-button-5'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:47:57.090581" elapsed="1.205124"/>
+</kw>
+<arg>ADD_TO_CART_BTN</arg>
+<status status="PASS" start="2025-09-02T10:47:56.826666" elapsed="1.469281"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:47:58.298231" elapsed="9.522663"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:07.821905" level="INFO">Clicking element 'css:.cart-label'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:07.821244" elapsed="0.740193"/>
+</kw>
+<arg>SHOPPING_CART_BTN</arg>
+<status status="PASS" start="2025-09-02T10:47:58.296314" elapsed="10.265385"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:08.563413" elapsed="0.070348"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:08.636465" level="INFO">Clicking element 'id:termsofservice'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:08.635017" elapsed="0.271556"/>
+</kw>
+<arg>AGREE_BTN</arg>
+<status status="PASS" start="2025-09-02T10:48:08.562103" elapsed="0.344706"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:08.908664" elapsed="0.175885"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:09.086163" level="INFO">Clicking element 'id:checkout'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:09.084954" elapsed="2.989507"/>
+</kw>
+<arg>CHECKOUT_BTN</arg>
+<status status="PASS" start="2025-09-02T10:48:08.907293" elapsed="3.167435"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:12.075972" elapsed="0.197979"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:12.275022" level="INFO">Clicking element 'id:edit-billing-address-button'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:12.274352" elapsed="0.203800"/>
+</kw>
+<arg>EDIT_BTN</arg>
+<status status="PASS" start="2025-09-02T10:48:12.075103" elapsed="0.403297"/>
+</kw>
+<kw name="Select From Dropdown" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:12.480177" elapsed="0.035671"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-09-02T10:48:12.516493" elapsed="0.017217"/>
+</kw>
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:12.536177" level="INFO">Selecting options from selection list 'id:billing-address-select' by label New Address.</msg>
+<arg>${${locator}}</arg>
+<arg>${option}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2025-09-02T10:48:12.535006" elapsed="0.381445"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Select From List By Label</arg>
+<arg>${${locator}}</arg>
+<arg>${option}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-09-02T10:48:12.534196" elapsed="0.382926"/>
+</kw>
+<arg>BILLING_DROPDOWN</arg>
+<arg>New Address</arg>
+<status status="PASS" start="2025-09-02T10:48:12.478936" elapsed="0.438631"/>
+</kw>
+<kw name="Give the Input" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:12.920064" elapsed="0.045413"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:12.967885" level="INFO">Typing text 'Nishvin' into text field 'id:BillingNewAddress_FirstName'.</msg>
+<arg>${${locator}}</arg>
+<arg>${${input_data}}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:12.965964" elapsed="0.295833"/>
+</kw>
+<arg>BILLING_FIRSTNAME</arg>
+<arg>FNAME</arg>
+<status status="PASS" start="2025-09-02T10:48:12.918837" elapsed="0.343160"/>
+</kw>
+<kw name="Give the Input" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:13.263008" elapsed="0.044189"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:13.308385" level="INFO">Typing text 'K' into text field 'id:BillingNewAddress_LastName'.</msg>
+<arg>${${locator}}</arg>
+<arg>${${input_data}}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:13.307553" elapsed="0.225388"/>
+</kw>
+<arg>BILLING_LASTNAME</arg>
+<arg>LNAME</arg>
+<status status="PASS" start="2025-09-02T10:48:13.262305" elapsed="0.272440"/>
+</kw>
+<kw name="Give the Input" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:13.538142" elapsed="0.042571"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:13.582017" level="INFO">Typing text 'nopeisnot19@gmail.com' into text field 'id:BillingNewAddress_Email'.</msg>
+<arg>${${locator}}</arg>
+<arg>${${input_data}}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:13.581226" elapsed="0.301327"/>
+</kw>
+<arg>BILLING_EMAIL</arg>
+<arg>EMAIL</arg>
+<status status="PASS" start="2025-09-02T10:48:13.536147" elapsed="0.346934"/>
+</kw>
+<kw name="Give the Input" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:13.886442" elapsed="0.083854"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:13.971765" level="INFO">Typing text 'MITM' into text field 'id:BillingNewAddress_Company'.</msg>
+<arg>${${locator}}</arg>
+<arg>${${input_data}}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:13.970769" elapsed="0.192895"/>
+</kw>
+<arg>BILLING_COMPANY</arg>
+<arg>COMP_NAME</arg>
+<status status="PASS" start="2025-09-02T10:48:13.883816" elapsed="0.280245"/>
+</kw>
+<kw name="Select From Dropdown" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:14.165891" elapsed="0.056399"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-09-02T10:48:14.222960" elapsed="0.023159"/>
+</kw>
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:14.249981" level="INFO">Selecting options from selection list '//select[@id='BillingNewAddress_CountryId']' by label India.</msg>
+<arg>${${locator}}</arg>
+<arg>${option}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2025-09-02T10:48:14.248037" elapsed="0.191333"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Select From List By Label</arg>
+<arg>${${locator}}</arg>
+<arg>${option}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-09-02T10:48:14.246993" elapsed="0.192630"/>
+</kw>
+<arg>COUNTRY_DROPDOWN</arg>
+<arg>India</arg>
+<status status="PASS" start="2025-09-02T10:48:14.164665" elapsed="0.275208"/>
+</kw>
+<kw name="Select From Dropdown" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:14.442346" elapsed="0.055156"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-09-02T10:48:14.498293" elapsed="0.020111"/>
+</kw>
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:14.521196" level="INFO">Selecting options from selection list '//select[@name='BillingNewAddress.StateProvinceId']' by label Karnataka.</msg>
+<msg time="2025-09-02T10:48:14.786657" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-02T10:48:14.787321" level="FAIL">NoSuchElementException: Message: Could not locate element with visible text: Karnataka; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+</msg>
+<arg>${${locator}}</arg>
+<arg>${option}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="FAIL" start="2025-09-02T10:48:14.519575" elapsed="0.278906">NoSuchElementException: Message: Could not locate element with visible text: Karnataka; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+</status>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:16.806603" level="INFO">Selecting options from selection list '//select[@name='BillingNewAddress.StateProvinceId']' by label Karnataka.</msg>
+<arg>${${locator}}</arg>
+<arg>${option}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2025-09-02T10:48:16.803656" elapsed="0.278523"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Select From List By Label</arg>
+<arg>${${locator}}</arg>
+<arg>${option}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-09-02T10:48:14.518842" elapsed="2.563643"/>
+</kw>
+<arg>STATE_DROPDOWN</arg>
+<arg>Karnataka</arg>
+<status status="PASS" start="2025-09-02T10:48:14.440659" elapsed="2.641991"/>
+</kw>
+<kw name="Give the Input" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:17.083704" elapsed="0.030791"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:17.116165" level="INFO">Typing text 'Mysore' into text field 'id:BillingNewAddress_City'.</msg>
+<arg>${${locator}}</arg>
+<arg>${${input_data}}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:17.114960" elapsed="0.136736"/>
+</kw>
+<arg>CITY_INPUT</arg>
+<arg>CITY_NAME</arg>
+<status status="PASS" start="2025-09-02T10:48:17.082959" elapsed="0.169000"/>
+</kw>
+<kw name="Give the Input" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:17.253452" elapsed="0.026016"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:17.280325" level="INFO">Typing text 'RP Road Kalamandir Nanjangud' into text field 'id:BillingNewAddress_Address1'.</msg>
+<arg>${${locator}}</arg>
+<arg>${${input_data}}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:17.279755" elapsed="0.156390"/>
+</kw>
+<arg>ADDRESS1_INPUT</arg>
+<arg>ADDRESS1</arg>
+<status status="PASS" start="2025-09-02T10:48:17.252334" elapsed="0.184103"/>
+</kw>
+<kw name="Give the Input" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:17.437694" elapsed="0.043429"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:17.483213" level="INFO">Typing text '571301' into text field 'id:BillingNewAddress_ZipPostalCode'.</msg>
+<arg>${${locator}}</arg>
+<arg>${${input_data}}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:17.481942" elapsed="0.172106"/>
+</kw>
+<arg>POSTAL_CODE</arg>
+<arg>PIN</arg>
+<status status="PASS" start="2025-09-02T10:48:17.436887" elapsed="0.217536"/>
+</kw>
+<kw name="Give the Input" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:17.656760" elapsed="0.033238"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:17.691736" level="INFO">Typing text '9876544214' into text field 'id:BillingNewAddress_PhoneNumber'.</msg>
+<arg>${${locator}}</arg>
+<arg>${${input_data}}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:17.690585" elapsed="0.176011"/>
+</kw>
+<arg>PHONE_NUMBER</arg>
+<arg>MOBILE</arg>
+<status status="PASS" start="2025-09-02T10:48:17.654963" elapsed="0.211880"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:17.868448" elapsed="0.033296"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:17.903183" level="INFO">Clicking element '(//button[@class='button-1 new-address-next-step-button'])[1]'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:17.902119" elapsed="0.117565"/>
+</kw>
+<arg>CONTINUE_BTN</arg>
+<status status="PASS" start="2025-09-02T10:48:17.867335" elapsed="0.152511"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:18.021144" elapsed="0.022537"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:18.044613" level="INFO">Clicking element '(//button[@class='button-1 new-address-next-step-button'])[1]'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:18.043913" elapsed="0.087273"/>
+</kw>
+<arg>CONTINUE_BTN</arg>
+<status status="PASS" start="2025-09-02T10:48:18.020111" elapsed="0.111224"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:18.132374" elapsed="0.262904"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:18.396511" level="INFO">Clicking element '//input[@id='shippingoption_1']'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:18.395748" elapsed="0.083416"/>
+</kw>
+<arg>RADIO_BTN</arg>
+<status status="PASS" start="2025-09-02T10:48:18.131530" elapsed="0.347976"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:18.481532" elapsed="0.040262"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:18.523299" level="INFO">Clicking element '//button[@class='button-1 shipping-method-next-step-button']'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:18.522272" elapsed="0.102030"/>
+</kw>
+<arg>RAD_CONTINUE</arg>
+<status status="PASS" start="2025-09-02T10:48:18.480071" elapsed="0.144429"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:18.625762" elapsed="0.461002"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:19.087631" level="INFO">Clicking element '//input[@name='paymentmethod' and @value='Payments.Manual']'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:19.087088" elapsed="0.101750"/>
+</kw>
+<arg>CREDIT_BTN</arg>
+<status status="PASS" start="2025-09-02T10:48:18.624748" elapsed="0.564226"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:19.190079" elapsed="0.020457"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:19.211397" level="INFO">Clicking element '//button[@class='button-1 payment-method-next-step-button']'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:19.210804" elapsed="0.075657"/>
+</kw>
+<arg>CREDIT_CONTINUE</arg>
+<status status="PASS" start="2025-09-02T10:48:19.189293" elapsed="0.097617"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:47:30.020415" elapsed="49.267283"/>
+</test>
+<status status="PASS" start="2025-09-02T10:47:29.293916" elapsed="49.995131"/>
+</suite>
+<status status="PASS" start="2025-09-02T10:47:29.271747" elapsed="50.019093"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="1" fail="0" skip="0">Tests</stat>
+<stat name="Checkout Test" id="s1-s1" pass="1" fail="0" skip="0">Tests.Checkout Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.4 on win32)" generated="2025-09-02T10:47:29.143715" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\nisarga.k\Desktop\RobotFramework - Task\tests">
+<suite id="s1-s1" name="Empty Login Test" source="C:\Users\nisarga.k\Desktop\RobotFramework - Task\tests\empty_login_test.robot">
+<test id="s1-s1-t1" name="Empty Login" line="5">
+<kw name="Open Login Page" owner="login_page">
+<kw name="Load Environment" owner="base">
+<kw name="Load Env" owner="env_loader">
+<msg time="2025-09-02T10:47:29.930562" level="INFO">${BROWSER} = chrome</msg>
+<msg time="2025-09-02T10:47:29.931692" level="INFO">${FNAME} = Nishvin</msg>
+<msg time="2025-09-02T10:47:29.932952" level="INFO">${LNAME} = K</msg>
+<msg time="2025-09-02T10:47:29.934672" level="INFO">${COMP_NAME} = MITM</msg>
+<msg time="2025-09-02T10:47:29.935622" level="INFO">${R_PASSWORD} = nopenope.19</msg>
+<msg time="2025-09-02T10:47:29.936860" level="INFO">${RC_PASSWORD} = nopenope.19</msg>
+<msg time="2025-09-02T10:47:29.941648" level="INFO">${EMAIL} = nopeisnot19@gmail.com</msg>
+<msg time="2025-09-02T10:47:29.944962" level="INFO">${INVALID_EMAIL} = nopeisnot@gmail.com</msg>
+<msg time="2025-09-02T10:47:29.946226" level="INFO">${PASSWORD} = nopenope.19</msg>
+<msg time="2025-09-02T10:47:29.948217" level="INFO">${EMPTY_PASSWORD} = </msg>
+<msg time="2025-09-02T10:47:29.949892" level="INFO">${PRODUCT_NAME} = Laptop</msg>
+<msg time="2025-09-02T10:47:29.951527" level="INFO">${CITY_NAME} = Mysore</msg>
+<msg time="2025-09-02T10:47:29.954017" level="INFO">${ADDRESS1} = RP Road Kalamandir Nanjangud</msg>
+<msg time="2025-09-02T10:47:29.955881" level="INFO">${PIN} = 571301</msg>
+<msg time="2025-09-02T10:47:29.957217" level="INFO">${MOBILE} = 9876544214</msg>
+<msg time="2025-09-02T10:47:29.958744" level="INFO">${CARD_NUM} = 4485601711271511</msg>
+<msg time="2025-09-02T10:47:29.961651" level="INFO">${MONTH} = 12</msg>
+<msg time="2025-09-02T10:47:29.965169" level="INFO">${YEAR} = 2031</msg>
+<msg time="2025-09-02T10:47:29.967013" level="INFO">${CVV} = 682</msg>
+<msg time="2025-09-02T10:47:29.975586" level="INFO">${BASE_URL} = https://demo.nopcommerce.com/</msg>
+<msg time="2025-09-02T10:47:29.975816" level="INFO">Loaded BASE_URL: https://demo.nopcommerce.com/</msg>
+<status status="PASS" start="2025-09-02T10:47:29.916698" elapsed="0.059212"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:47:29.915658" elapsed="0.060448"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:29.976867" level="INFO">Opening browser 'chrome' to base url 'https://demo.nopcommerce.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-02T10:47:29.976336" elapsed="7.875609"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-02T10:47:37.852249" elapsed="1.209598"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:47:29.914779" elapsed="9.147317"/>
+</kw>
+<kw name="Click Log in Link" owner="login_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:39.063987" level="INFO">Clicking element 'class:ico-login'.</msg>
+<arg>${LOGIN_LINK}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:47:39.063258" elapsed="3.004681"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:47:39.062452" elapsed="3.005906"/>
+</kw>
+<kw name="Enter Username" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:42.071323" level="INFO">Typing text 'nopeisnot19@gmail.com' into text field '//input[@class='email']'.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:47:42.070045" elapsed="2.365338"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:47:42.068874" elapsed="2.366773"/>
+</kw>
+<kw name="Enter Empty Password" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:44.439128" level="INFO">Typing text '' into text field '//input[@class='password']'.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${EMPTY_PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:47:44.437720" elapsed="3.056703"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:47:44.436013" elapsed="3.058646"/>
+</kw>
+<kw name="Click Login" owner="login_page">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:47.496667" level="INFO">Clicking button '//button[@class='button-1 login-button']'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:47:47.495646" elapsed="3.376525"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-02T10:47:52.889047" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-02T10:47:50.872782" elapsed="2.017473"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:47:47.494966" elapsed="5.395796"/>
+</kw>
+<kw name="Verification" owner="login_page">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:47:53.579669" level="INFO">Current page contains text 'Login was unsuccessful'.</msg>
+<arg>Login was unsuccessful</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-02T10:47:52.892445" elapsed="0.687583"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:47:52.891274" elapsed="0.689174"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:47:29.913787" elapsed="23.667319"/>
+</test>
+<status status="PASS" start="2025-09-02T10:47:29.268112" elapsed="24.314422"/>
+</suite>
+<status status="PASS" start="2025-09-02T10:47:29.245939" elapsed="24.374684"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="1" fail="0" skip="0">Tests</stat>
+<stat name="Empty Login Test" id="s1-s1" pass="1" fail="0" skip="0">Tests.Empty Login Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

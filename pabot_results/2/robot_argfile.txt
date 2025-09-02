@@ -1,0 +1,16 @@
+--suite Tests.Empty Login Test
+--variable CALLER_ID:734bdbdfe9f84489872477dd6c7dd6dd
+--variable PABOTLIBURI:127.0.0.1:8270
+--variable PABOTEXECUTIONPOOLID:1
+--variable PABOTISLASTEXECUTIONINPOOL:0
+--variable PABOTNUMBEROFPROCESSES:7
+--variable PABOTQUEUEINDEX:2
+--variable PABOTLASTLEVEL:Tests.Empty Login Test
+--listener RobotStackTracer
+--log NONE
+--report NONE
+--xunit NONE
+--outputdir .\pabot_results\2
+--consolecolors off
+--consolemarkers off
+tests/

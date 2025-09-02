@@ -1,0 +1,16 @@
+--suite Tests.End To End
+--variable CALLER_ID:d64bd8fb5d8d4062bc995af66e68a4dc
+--variable PABOTLIBURI:127.0.0.1:8270
+--variable PABOTEXECUTIONPOOLID:6
+--variable PABOTISLASTEXECUTIONINPOOL:0
+--variable PABOTNUMBEROFPROCESSES:7
+--variable PABOTQUEUEINDEX:3
+--variable PABOTLASTLEVEL:Tests.End To End
+--listener RobotStackTracer
+--log NONE
+--report NONE
+--xunit NONE
+--outputdir .\pabot_results\3
+--consolecolors off
+--consolemarkers off
+tests/

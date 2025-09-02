@@ -1,0 +1,16 @@
+--suite Tests.Valid login test
+--variable CALLER_ID:7163261145f444249ae588c0893d42f3
+--variable PABOTLIBURI:127.0.0.1:8270
+--variable PABOTEXECUTIONPOOLID:2
+--variable PABOTISLASTEXECUTIONINPOOL:1
+--variable PABOTNUMBEROFPROCESSES:7
+--variable PABOTQUEUEINDEX:7
+--variable PABOTLASTLEVEL:
+--listener RobotStackTracer
+--log NONE
+--report NONE
+--xunit NONE
+--outputdir .\pabot_results\7
+--consolecolors off
+--consolemarkers off
+tests/

@@ -1,0 +1,55 @@
+==============================================================================
+Tests                                                                         
+==============================================================================
+Tests.End To End                                                              
+==============================================================================
+Login Test                                                              
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\nisarga.k\Desktop\RobotFramework - Task\tests\end_to_end.robot:7
+    T:  Login Test    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\nisarga.k\Desktop\RobotFramework - Task\tests\end_to_end.robot:27
+      Click on the Element    SHOPPING_CART_BTN
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\nisarga.k\Desktop\RobotFramework - Task\Pages\reduce_page.robot:20
+      Click Element    ${${locator}}
+      |  ${${locator}} = css:.cart-label (str)
+______________________________________________________________________________
+| FAIL |
+ElementClickInterceptedException: Message: element click intercepted: Element <span class="cart-label">...</span> is not clickable at point (1049, 22). Other element would receive the click: <p class="content">...</p>
+  (Session info: chrome=139.0.7258.155); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff64d023d85+79397]
+	GetHandleVerifier [0x0x7ff64d023de0+79488]
+	(No symbol) [0x0x7ff64cdcc0fa]
+	(No symbol) [0x0x7ff64ce2afd9]
+	(No symbol) [0x0x7ff64ce28972]
+	(No symbol) [0x0x7ff64ce259c1]
+	(No symbol) [0x0x7ff64ce248b1]
+	(No symbol) [0x0x7ff64ce16484]
+	(No symbol) [0x0x7ff64ce4b19a]
+	(No symbol) [0x0x7ff64ce15996]
+	(No symbol) [0x0x7ff64ce4b3b0]
+	(No symbol) [0x0x7ff64ce73344]
+	(No symbol) [0x0x7ff64ce4af73]
+	(No symbol) [0x0x7ff64ce141b1]
+	(No symbol) [0x0x7ff64ce14f43]
+	GetHandleVerifier [0x0x7ff64d2ee1ed+3005069]
+	GetHandleVerifier [0x0x7ff64d2e831d+2980797]
+	GetHandleVerifier [0x0x7ff64d307e0d+3110573]
+	GetHandleVerifier [0x0x7ff64d03d6de+184190]
+	GetHandleVerifier [0x0x7ff64d04516f+215567]
+	GetHandleVerifier [0x0x7ff64d02c974+115220]
+	GetHandleVerifier [0x0x7ff64d02cb29+115657]
+	GetHandleVerifier [0x0x7ff64d013268+11016]
+	BaseThreadInitThunk [0x0x7ffa96b8e8d7+23]
+	RtlUserThreadStart [0x0x7ffa9855c34c+44]
+------------------------------------------------------------------------------
+Tests.End To End                                                      | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests                                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\nisarga.k\Desktop\RobotFramework - Task\pabot_results\3\output.xml

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.4 on win32)" generated="2025-09-02T10:48:06.437785" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\nisarga.k\Desktop\RobotFramework - Task\tests">
+<suite id="s1-s1" name="Valid login test" source="C:\Users\nisarga.k\Desktop\RobotFramework - Task\tests\Valid_login_test.robot">
+<test id="s1-s1-t1" name="Login Test" line="22">
+<kw name="Open Login Page" owner="reduce_page">
+<kw name="Load Environment" owner="base">
+<kw name="Load Env" owner="env_loader">
+<msg time="2025-09-02T10:48:07.527033" level="INFO">${BROWSER} = chrome</msg>
+<msg time="2025-09-02T10:48:07.529308" level="INFO">${FNAME} = Nishvin</msg>
+<msg time="2025-09-02T10:48:07.531564" level="INFO">${LNAME} = K</msg>
+<msg time="2025-09-02T10:48:07.534031" level="INFO">${COMP_NAME} = MITM</msg>
+<msg time="2025-09-02T10:48:07.537039" level="INFO">${R_PASSWORD} = nopenope.19</msg>
+<msg time="2025-09-02T10:48:07.539979" level="INFO">${RC_PASSWORD} = nopenope.19</msg>
+<msg time="2025-09-02T10:48:07.542293" level="INFO">${EMAIL} = nopeisnot19@gmail.com</msg>
+<msg time="2025-09-02T10:48:07.545029" level="INFO">${INVALID_EMAIL} = nopeisnot@gmail.com</msg>
+<msg time="2025-09-02T10:48:07.548827" level="INFO">${PASSWORD} = nopenope.19</msg>
+<msg time="2025-09-02T10:48:07.552749" level="INFO">${EMPTY_PASSWORD} = </msg>
+<msg time="2025-09-02T10:48:07.557157" level="INFO">${PRODUCT_NAME} = Laptop</msg>
+<msg time="2025-09-02T10:48:07.559755" level="INFO">${CITY_NAME} = Mysore</msg>
+<msg time="2025-09-02T10:48:07.562508" level="INFO">${ADDRESS1} = RP Road Kalamandir Nanjangud</msg>
+<msg time="2025-09-02T10:48:07.564641" level="INFO">${PIN} = 571301</msg>
+<msg time="2025-09-02T10:48:07.569453" level="INFO">${MOBILE} = 9876544214</msg>
+<msg time="2025-09-02T10:48:07.573637" level="INFO">${CARD_NUM} = 4485601711271511</msg>
+<msg time="2025-09-02T10:48:07.576444" level="INFO">${MONTH} = 12</msg>
+<msg time="2025-09-02T10:48:07.578991" level="INFO">${YEAR} = 2031</msg>
+<msg time="2025-09-02T10:48:07.581998" level="INFO">${CVV} = 682</msg>
+<msg time="2025-09-02T10:48:07.591158" level="INFO">${BASE_URL} = https://demo.nopcommerce.com/</msg>
+<msg time="2025-09-02T10:48:07.592223" level="INFO">Loaded BASE_URL: https://demo.nopcommerce.com/</msg>
+<status status="PASS" start="2025-09-02T10:48:07.519985" elapsed="0.072414"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:48:07.518357" elapsed="0.074287"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:07.593893" level="INFO">Opening browser 'chrome' to base url 'https://demo.nopcommerce.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-02T10:48:07.592979" elapsed="4.504457"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-02T10:48:12.097901" elapsed="0.378144"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:48:07.517126" elapsed="4.959173"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:12.477661" elapsed="0.059381"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:12.538729" level="INFO">Clicking element 'class:ico-login'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:12.537658" elapsed="1.429941"/>
+</kw>
+<arg>LOGIN_LINK</arg>
+<status status="PASS" start="2025-09-02T10:48:12.476696" elapsed="1.491235"/>
+</kw>
+<kw name="Give the Input" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:13.969501" elapsed="0.041991"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:14.013040" level="INFO">Typing text 'nopeisnot19@gmail.com' into text field '//input[@class='email']'.</msg>
+<arg>${${locator}}</arg>
+<arg>${${input_data}}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:14.011978" elapsed="0.255230"/>
+</kw>
+<arg>EMAIL_FIELD</arg>
+<arg>EMAIL</arg>
+<status status="PASS" start="2025-09-02T10:48:13.968446" elapsed="0.299080"/>
+</kw>
+<kw name="Give the Input" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:14.269471" elapsed="0.034295"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:14.305085" level="INFO">Typing text 'nopenope.19' into text field '//input[@class='password']'.</msg>
+<arg>${${locator}}</arg>
+<arg>${${input_data}}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:14.304188" elapsed="0.200325"/>
+</kw>
+<arg>PASSWORD_FIELD</arg>
+<arg>PASSWORD</arg>
+<status status="PASS" start="2025-09-02T10:48:14.268166" elapsed="0.236635"/>
+</kw>
+<kw name="Click on the Element" owner="reduce_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${${locator}}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T10:48:14.506156" elapsed="0.034770"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T10:48:14.542063" level="INFO">Clicking element '//button[@class='button-1 login-button']'.</msg>
+<arg>${${locator}}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T10:48:14.541335" elapsed="1.809780"/>
+</kw>
+<arg>LOGIN_BUTTON</arg>
+<status status="PASS" start="2025-09-02T10:48:14.505191" elapsed="1.846332"/>
+</kw>
+<status status="PASS" start="2025-09-02T10:48:07.515636" elapsed="8.836364"/>
+</test>
+<status status="PASS" start="2025-09-02T10:48:06.573911" elapsed="9.779604"/>
+</suite>
+<status status="PASS" start="2025-09-02T10:48:06.513457" elapsed="9.844340"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="1" fail="0" skip="0">Tests</stat>
+<stat name="Valid login test" id="s1-s1" pass="1" fail="0" skip="0">Tests.Valid login test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

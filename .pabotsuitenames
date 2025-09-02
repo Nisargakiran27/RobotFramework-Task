@@ -1,0 +1,12 @@
+datasources:ce1124e1ccd15c26276177fec67d576260c1378a
+commandlineoptions:97d170e1550eee4afc0af065b78cda302a97674c
+suitesfrom:no-suites-from-option
+file:85e8b29418b301b455323f155bd73ce1f7c2503e
+--suite Tests.Add To Cart Test
+--suite Tests.Checkout Test
+--suite Tests.Empty Login Test
+--suite Tests.End To End
+--suite Tests.Invalid login test
+--suite Tests.Payment Test
+--suite Tests.Search Product
+--suite Tests.Valid login test

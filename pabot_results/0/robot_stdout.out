@@ -1,0 +1,49 @@
+==============================================================================
+Tests                                                                         
+==============================================================================
+Tests.Add To Cart Test                                                        
+==============================================================================
+Test case to till checkout btn                                          
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\nisarga.k\Desktop\RobotFramework - Task\tests\add_to_cart_test.robot:6
+    T:  Test case to till checkout btn    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\nisarga.k\Desktop\RobotFramework - Task\tests\add_to_cart_test.robot:26
+      Click on the Element    SHOPPING_CART_BTN
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\nisarga.k\Desktop\RobotFramework - Task\Pages\reduce_page.robot:19
+      Wait Until Element Is Visible    ${${locator}}    10s
+      |  ${${locator}} = css:.cart-label (str)
+______________________________________________________________________________
+| FAIL |
+TimeoutException: Message: script timeout
+  (Session info: chrome=139.0.7258.155)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff64d023d85+79397]
+	GetHandleVerifier [0x0x7ff64d023de0+79488]
+	(No symbol) [0x0x7ff64cdcbf2c]
+	(No symbol) [0x0x7ff64ce746b2]
+	(No symbol) [0x0x7ff64ce4b19a]
+	(No symbol) [0x0x7ff64ce73344]
+	(No symbol) [0x0x7ff64ce4af73]
+	(No symbol) [0x0x7ff64ce141b1]
+	(No symbol) [0x0x7ff64ce14f43]
+	GetHandleVerifier [0x0x7ff64d2ee1ed+3005069]
+	GetHandleVerifier [0x0x7ff64d2e831d+2980797]
+	GetHandleVerifier [0x0x7ff64d307e0d+3110573]
+	GetHandleVerifier [0x0x7ff64d03d6de+184190]
+	GetHandleVerifier [0x0x7ff64d04516f+215567]
+	GetHandleVerifier [0x0x7ff64d02c974+115220]
+	GetHandleVerifier [0x0x7ff64d02cb29+115657]
+	GetHandleVerifier [0x0x7ff64d013268+11016]
+	BaseThreadInitThunk [0x0x7ffa96b8e8d7+23]
+	RtlUserThreadStart [0x0x7ffa9855c34c+44]
+------------------------------------------------------------------------------
+Tests.Add To Cart Test                                                | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests                                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\nisarga.k\Desktop\RobotFramework - Task\pabot_results\0\output.xml

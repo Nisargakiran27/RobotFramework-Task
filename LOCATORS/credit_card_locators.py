@@ -1,0 +1,7 @@
+CARD_NAME="id:CardholderName"
+CARD_NUMBER="//input[@id='CardNumber']"
+EXP_MONTH_DROPDOWN="id:ExpireMonth"
+EXP_YEAR_DROPDOWN="id:ExpireYear"
+CARD_CODE="id:CardCode"
+CARD_CONTINUE_BTN="//button[@class='button-1 payment-info-next-step-button']"
+FINAL_CONFIRM_BTN="//button[@class='button-1 confirm-order-next-step-button']"
